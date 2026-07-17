@@ -1,0 +1,12 @@
+backup/
+build/
+dist/
+models/
+tmp/
+work/
+tools/vendor/
+tools/qtlinguist/
+__pycache__/
+*.pyc
+.ff3_ua_backup/
+.browser-runtime/
